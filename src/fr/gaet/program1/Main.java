@@ -4,6 +4,11 @@ import java.io.IOException;
 
 public class Main {
     public static void main(String[] args) throws IOException {
-       NumbToKeyboard.readLineFromKeyboard();
-    }
+    	Apple apple = new Apple("Apple");
+    	PineApple pineApple = new PineApple("PineApple");
+    	apple.info();
+		apple.taste();
+    pineApple.info();
+    pineApple.taste();
+	}
 }
