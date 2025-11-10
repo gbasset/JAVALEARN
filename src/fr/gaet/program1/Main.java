@@ -18,7 +18,7 @@ public class Main {
 	
     if(pineApple instanceof PeelFruit) {
     			System.out.println("PineApple can be peeled.");
-    }
+    	}
     }
     
 }
