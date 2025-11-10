@@ -10,5 +10,15 @@ public class Main {
 		apple.taste();
     pineApple.info();
     pineApple.taste();
+    if(apple instanceof PeelFruit) {
+		System.out.println("Apple can be peeled.");
+	} else {
+		System.out.println("Apple cannot be peeled.");
 	}
+	
+    if(pineApple instanceof PeelFruit) {
+    			System.out.println("PineApple can be peeled.");
+    }
+    }
+    
 }

@@ -1,6 +1,6 @@
 package fr.gaet.program1;
 
-public class PineApple extends Fruit {
+public class PineApple extends Fruit implements PeelFruit {
 	public PineApple(String name) {
 		super(name); 
 	}
@@ -19,5 +19,16 @@ public class PineApple extends Fruit {
 	public Boolean hasSeed() {
 		return false;
 	}
+
+	@Override
+	public boolean peel() {
+		return true;
+	}
+
+	@Override
+	public String getSkinType() {
+		return "Rough and spiky";
+	}
+	
 
 }
