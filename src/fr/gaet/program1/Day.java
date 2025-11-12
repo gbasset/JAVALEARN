@@ -23,5 +23,4 @@ public enum Day {
 		return message;
 	}
 	
-	
 }
